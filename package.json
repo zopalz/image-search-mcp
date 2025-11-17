@@ -1,0 +1,28 @@
+{
+  "name": "image-search-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for searching images using DuckDuckGo and other providers",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "image-search-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "npm run build && node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "image-search", "duckduckgo"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "typescript": "^5.7.2"
+  }
+}
